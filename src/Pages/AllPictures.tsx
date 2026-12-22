@@ -1,0 +1,69 @@
+export default function AllPicture() {
+  return (
+    <div className="text-center">
+      <h1>Всі картини</h1>
+      <div className="flex flex-wrap gap-3 pl-20 pr-20">
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Zelfportret_Rijksmuseum_SK-A-3262.jpeg/250px-Zelfportret_Rijksmuseum_SK-A-3262.jpeg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Stilleven_met_kool_en_klompen_-_s0137V1962_-_Van_Gogh_Museum.jpg/250px-Stilleven_met_kool_en_klompen_-_s0137V1962_-_Van_Gogh_Museum.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Vincent_van_Gogh_-_Beach_at_Scheveningen_in_calm_weather_%28F2%29.jpg/250px-Vincent_van_Gogh_-_Beach_at_Scheveningen_in_calm_weather_%28F2%29.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/A_Girl_in_the_Street_F13.jpg/250px-A_Girl_in_the_Street_F13.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Van_Gogh_-_Meisje_in_het_bos_%28Girl_in_a_Wood%29_1882.jpg/250px-Van_Gogh_-_Meisje_in_het_bos_%28Girl_in_a_Wood%29_1882.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Zeegezicht_bij_Scheveningen_-_s0416M1990_-_Van_Gogh_Museum.jpg/250px-Zeegezicht_bij_Scheveningen_-_s0416M1990_-_Van_Gogh_Museum.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg/250px-Twee_vrouwen_in_het_veen_-_s0129V1962_-_Van_Gogh_Museum.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/F20_JH417.webp/250px-F20_JH417.webp?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vincent_van_Gogh_-_Weaver_-_Google_Art_Project.jpg/250px-Vincent_van_Gogh_-_Weaver_-_Google_Art_Project.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Van_Gogh_-_Weber_vor_offenem_Fenster_mit_Blick_auf_den_Turm_von_Nuenen.jpeg/250px-Van_Gogh_-_Weber_vor_offenem_Fenster_mit_Blick_auf_den_Turm_von_Nuenen.jpeg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Still_Life_with_Yellow_Straw_Hat_-_Vincent_Van_Gogh.jpg/250px-Still_Life_with_Yellow_Straw_Hat_-_Vincent_Van_Gogh.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Still_Life_with_Bible_-_Stilleven_met_bijbel_-_Vincent_van_Gogh.png/250px-Still_Life_with_Bible_-_Stilleven_met_bijbel_-_Vincent_van_Gogh.png?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg/250px-Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Zelfportret_met_vilthoed_-_s0162V1962_-_Van_Gogh_Museum.jpg/250px-Zelfportret_met_vilthoed_-_s0162V1962_-_Van_Gogh_Museum.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gezicht_op_Parijs_-_s0013V1962_-_Van_Gogh_Museum.jpg/250px-Gezicht_op_Parijs_-_s0013V1962_-_Van_Gogh_Museum.jpg?utm_source=uk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          alt=""
+        />
+      </div>
+    </div>
+  );
+}
